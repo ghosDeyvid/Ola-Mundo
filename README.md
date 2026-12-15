@@ -3,4 +3,4 @@ Primeiro repositório de Git e GitHub
 
 Repositório crido
 
-essa linaha eu aterei
+essa linha eu aterei
